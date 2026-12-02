@@ -1,0 +1,1392 @@
+{
+ "version": "2026-12-02",
+ "note": "공개 정보만 담습니다. 개인 정보 없음. '미확인'은 카드사 확인 필요. calc는 앱 추정 계산용(근사치).",
+ "cards": [
+  {
+   "id": "hyundai-bluemembers-platplus",
+   "issuer": "현대",
+   "name": "Hyundai BLUEmembers Platinum Plus",
+   "fee": null,
+   "min_spend": null,
+   "status": "보유",
+   "benefits": [
+    {
+     "cat": "전체",
+     "type": "적립",
+     "rate": "M포인트 적립(플래티넘 플러스 세부 적립률 미확인)",
+     "cap": "미확인"
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://www.banksalad.com/product/cards/CARD003589",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "samsung-id-plugin",
+   "issuer": "삼성",
+   "name": "삼성 iD PLUG-IN 카드",
+   "fee": 20000,
+   "min_spend": 400000,
+   "status": "보유(2024.02 출시)",
+   "benefits": [
+    {
+     "cat": "전기차충전",
+     "type": "할인",
+     "rate": "20%(40만↑)/40%(80만↑)",
+     "cap": "1만/2만",
+     "calc": {
+      "cats": [
+       "주유충전"
+      ],
+      "tiers": [
+       [
+        400000,
+        20,
+        10000
+       ],
+       [
+        800000,
+        40,
+        20000
+       ]
+      ]
+     }
+    },
+    {
+     "cat": "주차·카카오T대리",
+     "type": "할인",
+     "rate": "20%",
+     "cap": "5천"
+    },
+    {
+     "cat": "OTT·음악 구독",
+     "type": "할인",
+     "rate": "20%",
+     "cap": "5천",
+     "calc": {
+      "cats": [
+       "구독"
+      ],
+      "pct": 20,
+      "cap": 5000
+     }
+    },
+    {
+     "cat": "자동차보험(현대해상 다이렉트)",
+     "type": "할인",
+     "rate": "연 1회 3만원",
+     "cap": "연 3만"
+    },
+    {
+     "cat": "해외",
+     "type": "할인",
+     "rate": "1%",
+     "cap": "-"
+    }
+   ],
+   "excluded": "앱 내 결제 제외, 관리비에 포함된 충전요금 제외",
+   "source": "https://www.ajd.co.kr/card/detail/36",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "shinhan-lg-guduk-gs-shine",
+   "issuer": "신한",
+   "name": "LG전자 구독愛 GS칼텍스 Shine",
+   "fee": null,
+   "min_spend": null,
+   "status": "보유(공개 페이지 미발견, 단종 추정)",
+   "benefits": [
+    {
+     "cat": "LG전자 구독료",
+     "type": "청구할인",
+     "rate": "정액",
+     "cap": "미확인(월 1만원 내외 추정)",
+     "calc": {
+      "cats": [
+       "LG구독"
+      ],
+      "flat": 10000
+     }
+    },
+    {
+     "cat": "GS칼텍스 주유",
+     "type": "할인",
+     "rate": "미확인",
+     "cap": "미확인"
+    }
+   ],
+   "excluded": "미확인(후속 카드 기준 아파트관리비·도시가스·전기요금·세금 실적 제외)",
+   "source": "https://www.shinhancard.com/pconts/html/card/apply/credit/1234346_2207.html",
+   "checked": "2026-12-02",
+   "discontinued": true
+  },
+  {
+   "id": "lotte-dept",
+   "issuer": "롯데",
+   "name": "롯데백화점 롯데카드",
+   "fee": 15000,
+   "min_spend": 300000,
+   "status": "보유",
+   "benefits": [
+    {
+     "cat": "롯데백화점 오프라인",
+     "type": "청구할인",
+     "rate": "15%",
+     "cap": "실적 30만→2만, 50만→3만, 100만→5만, 200만→10만",
+     "calc": {
+      "cats": [
+       "롯데백화점"
+      ],
+      "tiers": [
+       [
+        300000,
+        15,
+        20000
+       ],
+       [
+        500000,
+        15,
+        30000
+       ],
+       [
+        1000000,
+        15,
+        50000
+       ],
+       [
+        2000000,
+        15,
+        100000
+       ]
+      ]
+     }
+    },
+    {
+     "cat": "롯데백화점",
+     "type": "쿠폰",
+     "rate": "5% e쿠폰 월 2매",
+     "cap": "최근 6개월 백화점 30만↑"
+    },
+    {
+     "cat": "할부",
+     "type": "무이자",
+     "rate": "12개월 수수료 면제",
+     "cap": "실적 충족 월"
+    }
+   ],
+   "excluded": "롯데백화점 이용분은 실적 제외. 엘롯데·롯데아울렛·롯데몰·롯데역사는 할인 제외",
+   "source": "https://www.card-gorilla.com/contents/detail/2548",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "shinhan-mrlife",
+   "issuer": "신한",
+   "name": "신한카드 Mr.Life",
+   "fee": 15000,
+   "min_spend": 300000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "공과금(전기·가스·통신)",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "실적 구간별"
+    },
+    {
+     "cat": "편의점·병원/약국·세탁소",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "실적 구간별"
+    },
+    {
+     "cat": "온라인쇼핑·택시·음식점(21~09시)",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "실적 구간별"
+    },
+    {
+     "cat": "대형마트(주말)",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "실적 구간별"
+    },
+    {
+     "cat": "주유(주말)",
+     "type": "할인",
+     "rate": "리터당 60원",
+     "cap": "-"
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://www.card-gorilla.com/contents/detail/4101",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "samsung-selectall",
+   "issuer": "삼성",
+   "name": "삼성 iD SELECT ALL",
+   "fee": 20000,
+   "min_spend": 400000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "선택형(아파트관리비·통신·교육 택)",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "미확인"
+    },
+    {
+     "cat": "선택형(온라인쇼핑·의료·배달·음식점·편의점·할인점·주유 택)",
+     "type": "할인",
+     "rate": "7%",
+     "cap": "미확인"
+    },
+    {
+     "cat": "OTT·쿠팡/네이버플러스 구독",
+     "type": "할인",
+     "rate": "50%",
+     "cap": "미확인"
+    },
+    {
+     "cat": "전체",
+     "type": "할인",
+     "rate": "0.7%(실적 무관)",
+     "cap": "없음"
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://www.card-gorilla.com/contents/detail/4101",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "samsung-idall",
+   "issuer": "삼성",
+   "name": "삼성 iD ALL",
+   "fee": 20000,
+   "min_spend": 400000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "백화점·할인점·슈퍼 중 최다 1개 영역",
+     "type": "할인",
+     "rate": "5%",
+     "cap": "40만↑ 5천 / 70만↑ 1만",
+     "calc": {
+      "cats": [
+       "마트",
+       "백화점"
+      ],
+      "pick": "max",
+      "tiers": [
+       [
+        400000,
+        5,
+        5000
+       ],
+       [
+        700000,
+        5,
+        10000
+       ]
+      ]
+     }
+    },
+    {
+     "cat": "주유·이동통신·아파트관리비 정기결제",
+     "type": "할인",
+     "rate": "2.5%",
+     "cap": "통합 40만↑ 5천 / 70만↑ 1만",
+     "calc": {
+      "cats": [
+       "주유충전",
+       "통신",
+       "관리비"
+      ],
+      "tiers": [
+       [
+        400000,
+        2.5,
+        5000
+       ],
+       [
+        700000,
+        2.5,
+        10000
+       ]
+      ]
+     }
+    },
+    {
+     "cat": "국내외 전체",
+     "type": "할인",
+     "rate": "0.5%",
+     "cap": "없음",
+     "calc": {
+      "cats": [
+       "*"
+      ],
+      "pct": 0.5
+     }
+    }
+   ],
+   "excluded": "공과금 실적 제외, 관리비 정기결제는 실적 인정",
+   "source": "https://www.ajd.co.kr/card/detail/729",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "lotte-loca365",
+   "issuer": "롯데",
+   "name": "LOCA 365",
+   "fee": 20000,
+   "min_spend": 500000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "아파트관리비",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "5천",
+     "calc": {
+      "cats": [
+       "관리비"
+      ],
+      "pct": 10,
+      "cap": 5000
+     }
+    },
+    {
+     "cat": "도시가스·전기",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "5천",
+     "calc": {
+      "cats": [
+       "가스전기"
+      ],
+      "pct": 10,
+      "cap": 5000
+     }
+    },
+    {
+     "cat": "이동통신",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "5천",
+     "calc": {
+      "cats": [
+       "통신"
+      ],
+      "pct": 10,
+      "cap": 5000
+     }
+    },
+    {
+     "cat": "대중교통",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "5천",
+     "calc": {
+      "cats": [
+       "대중교통"
+      ],
+      "pct": 10,
+      "cap": 5000
+     }
+    },
+    {
+     "cat": "배달앱",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "5천",
+     "calc": {
+      "cats": [
+       "배달"
+      ],
+      "pct": 10,
+      "cap": 5000
+     }
+    },
+    {
+     "cat": "보험료",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "5천",
+     "calc": {
+      "cats": [
+       "보험"
+      ],
+      "pct": 10,
+      "cap": 5000
+     }
+    },
+    {
+     "cat": "학습지",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "5천",
+     "calc": {
+      "cats": [
+       "학습지"
+      ],
+      "pct": 10,
+      "cap": 5000
+     }
+    },
+    {
+     "cat": "스트리밍",
+     "type": "할인",
+     "rate": "1,500원",
+     "cap": "월 1건",
+     "calc": {
+      "cats": [
+       "구독"
+      ],
+      "flat": 1500
+     }
+    }
+   ],
+   "excluded": "할인받은 건도 실적 인정. 건당 2만원 이상만 할인. 월 최대 36,500",
+   "source": "https://www.card-gorilla.com/contents/detail/3800",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "shinhan-deeponce",
+   "issuer": "신한",
+   "name": "신한카드 Deep Once",
+   "fee": null,
+   "min_spend": 400000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "월납요금(관리비·통신·가스·전기·렌탈·OTT)",
+     "type": "적립",
+     "rate": "건당 최대 6천P",
+     "cap": "월 3건, 실적 40/80/120만 구간"
+    }
+   ],
+   "excluded": "상품권·선불충전 등",
+   "source": "https://www.card-gorilla.com/contents/detail/2721",
+   "checked": "2026-12-02",
+   "fee_note": "연회비 미확인"
+  },
+  {
+   "id": "woori-routine",
+   "issuer": "우리",
+   "name": "카드의정석2 ROUTINE",
+   "fee": 28000,
+   "min_spend": 500000,
+   "status": "발급중(2026.05 출시)",
+   "benefits": [
+    {
+     "cat": "정기결제(공과금·통신·구독)",
+     "type": "청구할인",
+     "rate": "15~30%",
+     "cap": "영역별 50만↑ 5천 / 100만↑ 1만",
+     "calc": {
+      "cats": [
+       "관리비",
+       "가스전기",
+       "통신",
+       "구독"
+      ],
+      "each": true,
+      "tiers": [
+       [
+        500000,
+        15,
+        5000
+       ],
+       [
+        1000000,
+        15,
+        10000
+       ]
+      ]
+     }
+    },
+    {
+     "cat": "간편결제(건당 5만↑)",
+     "type": "청구할인",
+     "rate": "건당 1천원",
+     "cap": "월 3회"
+    },
+    {
+     "cat": "해외",
+     "type": "청구할인",
+     "rate": "1.5%",
+     "cap": "반기 6만"
+    }
+   ],
+   "excluded": "전기·가스요금 실적 제외",
+   "source": "https://www.ajd.co.kr/card/detail/1052",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "hyundai-alphabet-o",
+   "issuer": "현대",
+   "name": "알파벳카드O",
+   "fee": 15000,
+   "min_spend": 400000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "주유·충전·정비·세차",
+     "type": "청구할인",
+     "rate": "10%",
+     "cap": "40만↑1만/80만↑2만/120만↑3.5만",
+     "calc": {
+      "cats": [
+       "주유충전"
+      ],
+      "tiers": [
+       [
+        400000,
+        10,
+        10000
+       ],
+       [
+        800000,
+        10,
+        20000
+       ],
+       [
+        1200000,
+        10,
+        35000
+       ]
+      ]
+     }
+    },
+    {
+     "cat": "이동통신·아파트관리비·도시가스",
+     "type": "청구할인",
+     "rate": "5%",
+     "cap": "40만↑5천/80만↑1만/120만↑1.5만",
+     "calc": {
+      "cats": [
+       "통신",
+       "관리비",
+       "가스전기"
+      ],
+      "tiers": [
+       [
+        400000,
+        5,
+        5000
+       ],
+       [
+        800000,
+        5,
+        10000
+       ],
+       [
+        1200000,
+        5,
+        15000
+       ]
+      ]
+     }
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://www.card-gorilla.com/contents/detail/3974",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "hyundai-alphabet-s",
+   "issuer": "현대",
+   "name": "알파벳카드S",
+   "fee": 15000,
+   "min_spend": 400000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "온라인몰·대형마트·슈퍼·백화점·프리미엄아울렛",
+     "type": "청구할인",
+     "rate": "10%",
+     "cap": "40만↑1만/80만↑2만/120만↑3.5만",
+     "calc": {
+      "cats": [
+       "온라인쇼핑",
+       "마트",
+       "백화점",
+       "롯데백화점",
+       "아울렛"
+      ],
+      "tiers": [
+       [
+        400000,
+        10,
+        10000
+       ],
+       [
+        800000,
+        10,
+        20000
+       ],
+       [
+        1200000,
+        10,
+        35000
+       ]
+      ]
+     }
+    },
+    {
+     "cat": "커피·편의점·대중교통",
+     "type": "청구할인",
+     "rate": "5%",
+     "cap": "40만↑5천/80만↑1만/120만↑1.5만",
+     "calc": {
+      "cats": [
+       "커피",
+       "편의점",
+       "대중교통"
+      ],
+      "tiers": [
+       [
+        400000,
+        5,
+        5000
+       ],
+       [
+        800000,
+        5,
+        10000
+       ],
+       [
+        1200000,
+        5,
+        15000
+       ]
+      ]
+     }
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://www.card-gorilla.com/contents/detail/3974",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "kb-youprime",
+   "issuer": "KB국민",
+   "name": "KB YOU Prime [일상팩]",
+   "fee": 30000,
+   "min_spend": 400000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "[일상팩] 주유·배달·통신/보험/APP",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "영역별 40만↑5천/80만↑7천/160만↑1만",
+     "calc": {
+      "cats": [
+       "주유충전",
+       "배달",
+       "통신",
+       "보험"
+      ],
+      "each": true,
+      "tiers": [
+       [
+        400000,
+        10,
+        5000
+       ],
+       [
+        800000,
+        10,
+        7000
+       ],
+       [
+        1600000,
+        10,
+        10000
+       ]
+      ]
+     }
+    },
+    {
+     "cat": "[일상팩] 온라인쇼핑·편의점·취미",
+     "type": "할인",
+     "rate": "5%",
+     "cap": "영역별 동일",
+     "calc": {
+      "cats": [
+       "온라인쇼핑",
+       "편의점"
+      ],
+      "each": true,
+      "tiers": [
+       [
+        400000,
+        5,
+        5000
+       ],
+       [
+        800000,
+        5,
+        7000
+       ],
+       [
+        1600000,
+        5,
+        10000
+       ]
+      ]
+     }
+    },
+    {
+     "cat": "[가족팩] 생활요금·온라인장보기·일상케어 10% / 학원·대형마트·카페 5%",
+     "type": "할인",
+     "rate": "10%/5%",
+     "cap": "영역별 동일"
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://www.ajd.co.kr/card/detail/982",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "kb-goodday",
+   "issuer": "KB국민",
+   "name": "굿데이카드",
+   "fee": 5000,
+   "min_spend": 300000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "주유",
+     "type": "할인",
+     "rate": "리터당 60원",
+     "cap": "-"
+    },
+    {
+     "cat": "통신",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "구간별"
+    },
+    {
+     "cat": "커피·편의점·약국·학원/헬스(120만↑)",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "구간별"
+    }
+   ],
+   "excluded": "미확인",
+   "source": "카드고릴라 검색결과",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "shinhan-discountplan",
+   "issuer": "신한",
+   "name": "신한카드 Discount Plan+",
+   "fee": 50000,
+   "min_spend": null,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "카페·음식점·편의점·배달·쇼핑·공과금",
+     "type": "할인",
+     "rate": "10%",
+     "cap": "월 3~10만(실적별)"
+    },
+    {
+     "cat": "OTT·멤버십",
+     "type": "할인",
+     "rate": "20%",
+     "cap": "통합"
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://www.card-gorilla.com/contents/detail/4101",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "shinhan-simpleplat",
+   "issuer": "신한",
+   "name": "신한카드 Simple Platinum#",
+   "fee": null,
+   "min_spend": null,
+   "status": "신규·갱신 발급 중단(단종)",
+   "benefits": [
+    {
+     "cat": "전체(관리비·공과금·4대보험·국세 포함)",
+     "type": "캐시백",
+     "rate": "1%",
+     "cap": "미확인",
+     "calc": {
+      "cats": [
+       "*"
+      ],
+      "pct": 1
+     }
+    },
+    {
+     "cat": "대형마트·통신·대중교통",
+     "type": "캐시백",
+     "rate": "+0.7%",
+     "cap": "미확인",
+     "calc": {
+      "cats": [
+       "마트",
+       "통신",
+       "대중교통"
+      ],
+      "pct": 0.7
+     }
+    }
+   ],
+   "excluded": "관리비·공과금도 실적 인정",
+   "source": "https://www.shinhancard.com/pconts/html/card/apply/credit/1188273_2207.html",
+   "checked": "2026-12-02",
+   "discontinued": true
+  },
+  {
+   "id": "lotte-likit15",
+   "issuer": "롯데",
+   "name": "LOCA LIKIT 1.5",
+   "fee": 10000,
+   "min_spend": 0,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "국내 전체",
+     "type": "할인",
+     "rate": "0.8%",
+     "cap": "없음",
+     "calc": {
+      "cats": [
+       "*"
+      ],
+      "pct": 0.8
+     }
+    },
+    {
+     "cat": "해외",
+     "type": "할인",
+     "rate": "1.5%",
+     "cap": "없음"
+    }
+   ],
+   "excluded": "-",
+   "source": "카드고릴라 검색결과",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "lotte-likit20",
+   "issuer": "롯데",
+   "name": "LOCA LIKIT 2.0",
+   "fee": 20000,
+   "min_spend": 0,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "국내 전체",
+     "type": "할인",
+     "rate": "1.2%",
+     "cap": "없음",
+     "calc": {
+      "cats": [
+       "*"
+      ],
+      "pct": 1.2
+     }
+    },
+    {
+     "cat": "해외",
+     "type": "할인",
+     "rate": "2.0%",
+     "cap": "없음"
+    }
+   ],
+   "excluded": "-",
+   "source": "카드고릴라 검색결과",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "lotte-locapro",
+   "issuer": "롯데",
+   "name": "LOCA Professional",
+   "fee": 300000,
+   "min_spend": null,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "전체",
+     "type": "캐시백",
+     "rate": "1% (+즉시결제 시 1%)",
+     "cap": "없음",
+     "calc": {
+      "cats": [
+       "*"
+      ],
+      "pct": 2,
+      "note": "즉시결제 시"
+     }
+    },
+    {
+     "cat": "분기 1천만↑",
+     "type": "상품권",
+     "rate": "롯데상품권 5만",
+     "cap": "분기 1회"
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://www.card-gorilla.com/contents/detail/3385",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "woori-diners",
+   "issuer": "우리",
+   "name": "Diners Club POINT",
+   "fee": 300000,
+   "min_spend": 0,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "전체",
+     "type": "적립",
+     "rate": "1% + (100만↑ 0.5%, 300만↑ 1%)",
+     "cap": "추가 월 5만P",
+     "calc": {
+      "cats": [
+       "*"
+      ],
+      "pct": 1,
+      "tiers_extra": [
+       [
+        1000000,
+        0.5,
+        50000
+       ],
+       [
+        3000000,
+        1,
+        50000
+       ]
+      ]
+     }
+    },
+    {
+     "cat": "바우처",
+     "type": "바우처",
+     "rate": "5종 택1 (예: 꿀머니 20만P)",
+     "cap": "연 1회"
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://www.card-gorilla.com/contents/detail/3385",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "amex-gold2",
+   "issuer": "현대(AMEX)",
+   "name": "American Express Gold Card Edition2",
+   "fee": 300000,
+   "min_spend": null,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "전체",
+     "type": "적립",
+     "rate": "1천원당 1MR",
+     "cap": "없음",
+     "calc": {
+      "cats": [
+       "*"
+      ],
+      "pct": 1,
+      "note": "1MR≈1원 가정"
+     }
+    },
+    {
+     "cat": "해외·특급호텔·여행·골프·면세",
+     "type": "적립",
+     "rate": "1천원당 3MR",
+     "cap": "영역별 4,500MR"
+    },
+    {
+     "cat": "바우처",
+     "type": "바우처",
+     "rate": "연 25만원 상당",
+     "cap": "연 1회"
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://www.card-gorilla.com/contents/detail/4252",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "samsung-the1",
+   "issuer": "삼성",
+   "name": "THE 1 (스카이패스)",
+   "fee": 245000,
+   "min_spend": 0,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "전체",
+     "type": "마일",
+     "rate": "1천원당 1마일",
+     "cap": "없음",
+     "calc": {
+      "cats": [
+       "*"
+      ],
+      "pct": 1.5,
+      "note": "1마일=15원 가정"
+     }
+    },
+    {
+     "cat": "특별(국내/해외 택)",
+     "type": "마일",
+     "rate": "1천원당 2마일",
+     "cap": "월 2천마일"
+    },
+    {
+     "cat": "바우처",
+     "type": "바우처",
+     "rate": "15만원 상당 택1",
+     "cap": "연 1회"
+    }
+   ],
+   "excluded": "-",
+   "source": "https://www.card-gorilla.com/contents/detail/4252",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "hana-jade",
+   "issuer": "하나",
+   "name": "JADE Classic",
+   "fee": 120000,
+   "min_spend": 0,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "전체",
+     "type": "적립",
+     "rate": "1%",
+     "cap": "없음(실적 무관)",
+     "calc": {
+      "cats": [
+       "*"
+      ],
+      "pct": 1
+     }
+    },
+    {
+     "cat": "해외 1.5% / 쇼핑·마트·주유 등 1.2%",
+     "type": "적립",
+     "rate": "1.2~1.5%",
+     "cap": "월 통합 10만점(50만↑)",
+     "calc": {
+      "cats": [
+       "온라인쇼핑",
+       "마트",
+       "백화점",
+       "주유충전"
+      ],
+      "pct": 0.2,
+      "min": 500000,
+      "cap": 100000
+     }
+    },
+    {
+     "cat": "디지털콘텐츠·스타벅스·택시",
+     "type": "적립",
+     "rate": "50%",
+     "cap": "1만/5천/5천",
+     "calc": {
+      "cats": [
+       "택시"
+      ],
+      "pct": 50,
+      "cap": 5000,
+      "min": 500000
+     }
+    },
+    {
+     "cat": "바우처",
+     "type": "바우처",
+     "rate": "10만원 상당 택1",
+     "cap": "연 1회"
+    }
+   ],
+   "excluded": "-",
+   "source": "https://www.ajd.co.kr/card/detail/1036",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "shinhan-lgcare",
+   "issuer": "신한",
+   "name": "LG전자 The 구독케어 신한카드",
+   "fee": 25000,
+   "min_spend": 300000,
+   "status": "발급중(2025.04 출시)",
+   "benefits": [
+    {
+     "cat": "LG전자 구독료",
+     "type": "청구할인",
+     "rate": "정액",
+     "cap": "30만↑ 1.3만 / 70만↑ 1.6만 / 130만↑ 2만",
+     "calc": {
+      "cats": [
+       "LG구독"
+      ],
+      "ftiers": [
+       [
+        300000,
+        13000
+       ],
+       [
+        700000,
+        16000
+       ],
+       [
+        1300000,
+        20000
+       ]
+      ]
+     }
+    }
+   ],
+   "excluded": "아파트관리비·도시가스·전기요금·세금·4대보험·스쿨뱅킹 등",
+   "source": "https://www.shinhancard.com/pconts/html/card/apply/credit/1234346_2207.html",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "lotte-lgenloca",
+   "issuer": "롯데",
+   "name": "LG구독엔로카",
+   "fee": 20000,
+   "min_spend": 800000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "LG전자 구독료",
+     "type": "청구할인",
+     "rate": "정액",
+     "cap": "80만↑ 1.8만 / 160만↑ 2.6만",
+     "calc": {
+      "cats": [
+       "LG구독"
+      ],
+      "ftiers": [
+       [
+        800000,
+        18000
+       ],
+       [
+        1600000,
+        26000
+       ]
+      ]
+     }
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://m.card-gorilla.com/contents/detail/4001",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "woori-lg",
+   "issuer": "우리",
+   "name": "LG전자 우리카드",
+   "fee": 15000,
+   "min_spend": 300000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "LG전자 구독료",
+     "type": "청구할인",
+     "rate": "정액",
+     "cap": "30만↑ 1만 / 70만↑ 1.5만 / 120만↑ 2만",
+     "calc": {
+      "cats": [
+       "LG구독"
+      ],
+      "ftiers": [
+       [
+        300000,
+        10000
+       ],
+       [
+        700000,
+        15000
+       ],
+       [
+        1200000,
+        20000
+       ]
+      ]
+     }
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://m.card-gorilla.com/contents/detail/4001",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "hana-moving-life",
+   "issuer": "하나",
+   "name": "MOVING카드 LIFE모드",
+   "fee": 20000,
+   "min_spend": 500000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "전기차충전",
+     "type": "적립",
+     "rate": "30%",
+     "cap": "주유 합산 월 1만",
+     "calc": {
+      "cats": [
+       "주유충전"
+      ],
+      "pct": 30,
+      "cap": 10000,
+      "min": 500000
+     }
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://www.hanacard.co.kr/OPI42000000D.web?CD_PD_SEQ=19243",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "hyundai-alphabet-h",
+   "issuer": "현대",
+   "name": "알파벳카드H",
+   "fee": 15000,
+   "min_spend": 400000,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "학원/유치원·병원/약국",
+     "type": "청구할인",
+     "rate": "10%",
+     "cap": "40만↑1만/80만↑2만/120만↑3.5만",
+     "calc": {
+      "cats": [
+       "학원",
+       "병원약국"
+      ],
+      "tiers": [
+       [
+        400000,
+        10,
+        10000
+       ],
+       [
+        800000,
+        10,
+        20000
+       ],
+       [
+        1200000,
+        10,
+        35000
+       ]
+      ]
+     }
+    },
+    {
+     "cat": "이동통신·아파트관리비·도시가스",
+     "type": "청구할인",
+     "rate": "5%",
+     "cap": "40만↑5천/80만↑1만/120만↑1.5만",
+     "calc": {
+      "cats": [
+       "통신",
+       "관리비",
+       "가스전기"
+      ],
+      "tiers": [
+       [
+        400000,
+        5,
+        5000
+       ],
+       [
+        800000,
+        5,
+        10000
+       ],
+       [
+        1200000,
+        5,
+        15000
+       ]
+      ]
+     }
+    }
+   ],
+   "excluded": "미확인",
+   "source": "https://www.card-gorilla.com/contents/detail/3974",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "hana-moving-allday",
+   "issuer": "하나",
+   "name": "MOVING카드 ALLDAY모드",
+   "fee": 20000,
+   "min_spend": 0,
+   "status": "발급중",
+   "benefits": [
+    {
+     "cat": "택시(카카오T 포함)·대중교통",
+     "type": "적립",
+     "rate": "3%",
+     "cap": "ALLDAY 통합 월 5만",
+     "calc": {
+      "cats": [
+       "택시",
+       "대중교통"
+      ],
+      "pct": 3,
+      "grp": "A"
+     }
+    },
+    {
+     "cat": "쇼핑·마트·백화점·배달",
+     "type": "적립",
+     "rate": "2%",
+     "cap": "통합 월 5만",
+     "calc": {
+      "cats": [
+       "온라인쇼핑",
+       "마트",
+       "백화점",
+       "롯데백화점",
+       "배달"
+      ],
+      "pct": 2,
+      "grp": "A"
+     }
+    },
+    {
+     "cat": "전체(3일 연속)",
+     "type": "적립",
+     "rate": "0.5→1%",
+     "cap": "없음",
+     "calc": {
+      "cats": [
+       "*"
+      ],
+      "pct": 0.5
+     }
+    }
+   ],
+   "excluded": "-",
+   "source": "https://www.hanacard.co.kr/OPI42000000D.web?CD_PD_SEQ=19243",
+   "checked": "2026-12-02",
+   "grp_caps": {
+    "A": 50000
+   }
+  }
+ ],
+ "schema": 1
+}
